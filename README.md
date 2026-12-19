@@ -2,9 +2,9 @@
 
 An end-to-end machine learning web app that estimates a student's campus placement chances from academic details. It covers the full pipeline: data exploration, model training and evaluation, a FastAPI prediction service, and a React frontend.
 
-**Live demo:** _coming soon_ (add the link here after deployment)
+**Live demo:** https://placement-predictor-eight-sepia.vercel.app
 
-![App screenshot](docs/screenshots/app-result.png)
+> The API runs on Render's free tier, so the first prediction after a period of inactivity can take about a minute.
 
 ## Features
 
