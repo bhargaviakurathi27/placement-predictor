@@ -1,6 +1,6 @@
 import { useState } from "react";
 
-const API_URL = "http://127.0.0.1:8000/predict";
+const API_URL = "https://placement-predictor-api-2giq.onrender.com/predict";
 
 const initialForm = {
   ssc_p: "",
